@@ -95,8 +95,16 @@
 </div>
 
 <br/>
+<!-- ───────────────────────── COMMUNITIES & BADGES ───────────────────────── -->
+<div align="center">
 
-<img src="./assets/footer.svg" width="100%" alt="Let's build something great" />
-![Google Cloud & NVIDIA](https://img.shields.io/badge/Google_Cloud_%26_NVIDIA-Community_Member-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![Flutter & Dart](https://img.shields.io/badge/Flutter_%26_Dart-Developer_Community-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Gemini Agent Ready](https://img.shields.io/badge/Gemini_Agent_Ready-Member-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+### 🏆 Developer Communities & Memberships
+
+<img src="https://img.shields.io/badge/GOOGLE%20CLOUD%20%26%20NVIDIA-COMMUNITY%20MEMBER-D4AF37?style=for-the-badge&logo=nvidia&logoColor=D4AF37&labelColor=0b0b10" alt="Google Cloud & NVIDIA" />
+<img src="https://img.shields.io/badge/FLUTTER%20%26%20DART-DEVELOPER%20COMMUNITY-D4AF37?style=for-the-badge&logo=flutter&logoColor=D4AF37&labelColor=0b0b10" alt="Flutter & Dart" />
+<img src="https://img.shields.io/badge/GEMINI%20AGENT%20READY-MEMBER-D4AF37?style=for-the-badge&logo=googlegemini&logoColor=D4AF37&labelColor=0b0b10" alt="Gemini Agent Ready" />
+<img src="https://img.shields.io/badge/EPIC%20GAMES-UNREAL%20DEVELOPER-E8DCC0?style=for-the-badge&logo=epicgames&logoColor=D4AF37&labelColor=0b0b10" alt="Epic Games" />
+
+</div>
+
+<br/>
