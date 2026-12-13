@@ -97,50 +97,7 @@
 <br/>
 <!-- ───────────────────────── COMMUNITIES & BADGES ───────────────────────── -->
 <div align="center">
-
-### 🏆 Developer Communities & Memberships
-
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <br/>
-      <img src="https://cdn.simpleicons.org/nvidia/76B900" width="48" height="48" alt="NVIDIA" />
-      <br/><br/>
-      <b>Google Cloud & NVIDIA</b>
-      <br/>
-      <sub>Community Member</sub>
-      <br/><br/>
-    </td>
-    <td align="center" width="25%">
-      <br/>
-      <img src="https://cdn.simpleicons.org/flutter/02569B" width="48" height="48" alt="Flutter" />
-      <br/><br/>
-      <b>Flutter & Dart</b>
-      <br/>
-      <sub>Developer Community</sub>
-      <br/><br/>
-    </td>
-    <td align="center" width="25%">
-      <br/>
-      <img src="https://cdn.simpleicons.org/googlegemini/4285F4" width="48" height="48" alt="Gemini" />
-      <br/><br/>
-      <b>Gemini Agent Ready</b>
-      <br/>
-      <sub>Program Member</sub>
-      <br/><br/>
-    </td>
-    <td align="center" width="25%">
-      <br/>
-      <img src="https://cdn.simpleicons.org/epicgames/D4AF37" width="48" height="48" alt="Epic Games" />
-      <br/><br/>
-      <b>Epic Games</b>
-      <br/>
-      <sub>Unreal Developer</sub>
-      <br/><br/>
-    </td>
-  </tr>
-</table>
-
+  <img src="./assets/communities.svg" width="100%" alt="Developer Communities & Memberships" />
 </div>
 
 <br/>
