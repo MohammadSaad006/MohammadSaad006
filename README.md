@@ -100,10 +100,46 @@
 
 ### 🏆 Developer Communities & Memberships
 
-<img src="https://img.shields.io/badge/GOOGLE%20CLOUD%20%26%20NVIDIA-COMMUNITY%20MEMBER-D4AF37?style=for-the-badge&logo=nvidia&logoColor=D4AF37&labelColor=0b0b10" alt="Google Cloud & NVIDIA" />
-<img src="https://img.shields.io/badge/FLUTTER%20%26%20DART-DEVELOPER%20COMMUNITY-D4AF37?style=for-the-badge&logo=flutter&logoColor=D4AF37&labelColor=0b0b10" alt="Flutter & Dart" />
-<img src="https://img.shields.io/badge/GEMINI%20AGENT%20READY-MEMBER-D4AF37?style=for-the-badge&logo=googlegemini&logoColor=D4AF37&labelColor=0b0b10" alt="Gemini Agent Ready" />
-<img src="https://img.shields.io/badge/EPIC%20GAMES-UNREAL%20DEVELOPER-E8DCC0?style=for-the-badge&logo=epicgames&logoColor=D4AF37&labelColor=0b0b10" alt="Epic Games" />
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <br/>
+      <img src="https://cdn.simpleicons.org/nvidia/76B900" width="48" height="48" alt="NVIDIA" />
+      <br/><br/>
+      <b>Google Cloud & NVIDIA</b>
+      <br/>
+      <sub>Community Member</sub>
+      <br/><br/>
+    </td>
+    <td align="center" width="25%">
+      <br/>
+      <img src="https://cdn.simpleicons.org/flutter/02569B" width="48" height="48" alt="Flutter" />
+      <br/><br/>
+      <b>Flutter & Dart</b>
+      <br/>
+      <sub>Developer Community</sub>
+      <br/><br/>
+    </td>
+    <td align="center" width="25%">
+      <br/>
+      <img src="https://cdn.simpleicons.org/googlegemini/4285F4" width="48" height="48" alt="Gemini" />
+      <br/><br/>
+      <b>Gemini Agent Ready</b>
+      <br/>
+      <sub>Program Member</sub>
+      <br/><br/>
+    </td>
+    <td align="center" width="25%">
+      <br/>
+      <img src="https://cdn.simpleicons.org/epicgames/D4AF37" width="48" height="48" alt="Epic Games" />
+      <br/><br/>
+      <b>Epic Games</b>
+      <br/>
+      <sub>Unreal Developer</sub>
+      <br/><br/>
+    </td>
+  </tr>
+</table>
 
 </div>
 
