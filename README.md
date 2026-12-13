@@ -97,3 +97,6 @@
 <br/>
 
 <img src="./assets/footer.svg" width="100%" alt="Let's build something great" />
+![Google Cloud & NVIDIA](https://img.shields.io/badge/Google_Cloud_%26_NVIDIA-Community_Member-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+![Flutter & Dart](https://img.shields.io/badge/Flutter_%26_Dart-Developer_Community-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Gemini Agent Ready](https://img.shields.io/badge/Gemini_Agent_Ready-Member-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
