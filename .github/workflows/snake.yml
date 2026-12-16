@@ -26,8 +26,11 @@ jobs:
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.PAT_TOKEN }}
           outputs: |
             dist/snake.svg?color_snake=#F5D76E&color_dots=#1c1912,#5c4a12,#9a7b1c,#D4AF37,#FFF1B8&color_dot_border=#ffffff0d
+        env:
+          GITHUB_TOKEN: ${{ secrets.PAT_TOKEN }}
 
       - name: Add dark frame and commit to assets/snake.svg
         run: |
@@ -55,11 +58,3 @@ jobs:
             git commit -m "chore: refresh contribution snake"
             git push
           fi
-      - name: Generate gold snake from my contributions
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake.svg?color_snake=#F5D76E&color_dots=#1c1912,#5c4a12,#9a7b1c,#D4AF37,#FFF1B8&color_dot_border=#ffffff0d
-        env:
-          GITHUB_TOKEN: ${{ secrets.PAT_TOKEN }}
